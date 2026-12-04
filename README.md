@@ -1,41 +1,51 @@
 # Hey, I'm Tommi 👋
 
-### Learning to code with AI in public, and y'all are my test dummies. 🧪
+I learned HTML and CSS back in the GeoCities and Angelfire days (and yes, on MySpace).
 
-I teach, I manage, I fix stuff, and now I'm learning to build with AI.
-This is where my experiments and dumb stuff live: the useful ones, the weird ones,
-and the ones that broke in ways I didn't know were possible.
+Then life happened. Now I'm back, super rusty, and building small things in plain HTML, CSS and JS.
 
-[Follow the chaos on X](https://x.com/tommithetechie)
+Some of them work. Some of them break in ways I didn't know were possible.
+
+All of it lands here.
+
+[Come hang out on X](https://x.com/tommithetechie) · [tommi.fun](https://tommi.fun)
+
+## By day
+
+I'm the person who figures out how a process actually works, plans the fix, then builds a small tool or web form so nobody has to do it the hard way again.
+
+A little Python now and then. A fair bit of vibe coding when I need something working by Friday.
+
+## What's in here
+
+**[disk-ball](https://github.com/tommithetechie/disk-ball)**
+Throw floppy disks into an office trash can. Drawn entirely in code.
+
+**[build-requests](https://github.com/tommithetechie/build-requests)**
+Y'all suggest it on X. I (try to) build it.
+
+**[Hotline-Navigator](https://github.com/tommithetechie/Hotline-Navigator)**
+A modern client for Hotline, the old-school chat and file-sharing network.
+
+## On the workbench
+
+Snake, in REAL BASIC. Line numbers, text graphics, WASD keys.
+The last Snake I coded was in Visual Basic around 2007, so this is gonna be humbling.
+
+More retro builds as they come. More small tools that fix annoying things. Probably a 3D-printed thing or two, eventually.
+
+## What I build with
+
+HTML · CSS · JavaScript · a little Python · web forms · whatever gets the job done
 
 ## Full honesty
 
-I do know some code, but I'm no expert, and it's been a while since I coded
-anything seriously. I'm super rusty, and that's kind of the point.
-The whole workflow has changed so much that I'm a beginner again in a lot of ways.
-So I'm shaking off the dust, letting AI help where it helps, and learning
-what's actually going on under the hood.
+I'm a learner, not an expert. Smaller steps, and I check every change myself.
 
-## What I'm doing here
-
-- **Building in public.** Small tools, dumb ideas, and a few things that actually work.
-- **Breaking stuff, probably on purpose.** Then figuring out why. That's the learning part.
-- **Keeping up with the AI firehose.** I got a good deal, so I'm making myself learn Grok, xAI, Cursor, and whatever dropped this morning.
-- **Still a retro nerd.** Old computers taught me that tech is supposed to be fun.
-
-## Currently poking at
-
-`AI coding tools` · `Cursor` · `Grok` · `HTML / CSS / JS` · `Python` · `prompting and workflows`
-
-## Repos
-
-Fresh account, so it's quiet in here for now. Experiments land here as I build them.
 If something looks broken, it probably is. Open an issue and roast me (nicely, please).
 
 ---
 
-### Build weird stuff. Learn out loud. Stumble forward.
-### Software comes and goes, but hardware is forever.
+Software comes and goes, but hardware is forever.
 
-- I totally used AI to write this and push this because I wanted to see if it would do it.
-- I read it, it looks good, I'm rolling with it!
+What should I build next?
