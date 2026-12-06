@@ -1,61 +1,72 @@
-# Hey, I'm Tommi 👋
+# Hey, I'm Tommi! 👋
 
-I build retro tools and small web projects in plain HTML, CSS, and JS. I make them with Grok Build and Grok Bot, then I check every change myself.
+I'm a lifelong tech enthusiast, tinkerer, IT professional, and ridiculously curious human.
 
-I learned HTML and CSS back in the GeoCities and Angelfire days (and yes, on MySpace).
+I grew up with dial-up internet, floppy disks, and the wonderfully chaotic early web. I first learned HTML and CSS during the days of GeoCities, Angelfire, and eventually MySpace.
 
-Then life happened. Now I'm back, super rusty, and shipping small things again.
+My fascination with technology never really went away.
 
-Some of them work. Some of them break in ways I didn't know were possible.
+These days, I'm exploring everything from vintage computers and forgotten software to modern AI, emerging technologies, and whatever else sends me down a rabbit hole.
 
-All of it lands here, and on [tommi.fun](https://tommi.fun).
+I love figuring out how things work, solving problems, experimenting with technology, and bringing ideas to life.
 
-[Come hang out on X](https://x.com/tommithetechie) · [tommi.fun](https://tommi.fun)
+Sometimes I build something useful. Sometimes I recreate something nostalgic. Sometimes I just want to see if something is possible.
 
-## Projects
+This is where some of those adventures end up.
 
-**[DeFraggle](https://tommi.fun/defraggle/)**
-A Windows 98-style Disk Defragmenter simulation in the browser that never touches a real disk.
+🌐 [tommi.fun](https://tommi.fun) · 🗨️ [Find me on X](https://x.com/tommithetechie)
 
-**[The Machine Room](https://tommi.fun/machine-room/)**
-A static archive of retro computers and gadgets.
+## 🛠️ Things I've built (That I've publicly shared so far)
 
-**[tommi.fun](https://tommi.fun)**
-A Y2K-inspired portfolio of small web experiments.
+**[DeFraggle](https://tommi.fun/defraggle/)**  
+The oddly satisfying experience of defragmenting a hard drive in Windows 98, recreated in your browser.
 
-**[build-requests](https://github.com/tommithetechie/build-requests)**
-Y'all suggest it on X. I (try to) build it.
+**[The Machine Room](https://tommi.fun/machine-room/)**  
+A little corner of the internet dedicated to retro computers, gadgets, and technology history.
 
-**[disk-ball](https://github.com/tommithetechie/disk-ball)**
-Throw floppy disks into an office trash can. Drawn entirely in code.
+**[tommi.fun](https://tommi.fun)**  
+My personal digital playground, with a little Y2K inspiration.
 
-## By day
+**[Build Requests](https://github.com/tommithetechie/build-requests)**  
+You suggest it. I explore whether I can build it.
 
-I'm the person who figures out how a process actually works, plans the fix, then builds a small tool or web form so nobody has to do it the hard way again.
+**[Disk Ball](https://github.com/tommithetechie/disk-ball)**  
+Throw floppy disks into an office trash can. Because why not?
 
-A little Python now and then. A fair bit of vibe coding when I need something working by Friday.
+## 💻 My professional side
 
-## On the workbench
+I have over a decade ofexperience in enterprise IT and 2 degrees in Information Technology.
 
-A retro file-transfer helper (in progress): pick an old machine and its ports, get a way to move files onto it.
+I'm particularly interested in understanding how systems work, investigating problems, improving processes, and finding creative ways to make technology more useful.
 
-Snake, in REAL BASIC. Line numbers, text graphics, WASD keys.
-The last Snake I coded was in Visual Basic around 2007, so this is gonna be humbling.
+I enjoy the challenge of figuring out not just what's broken, but why it's broken and how it could work better.
 
-More retro builds as they come. More small tools that fix annoying things. Probably a 3D-printed thing or two, eventually.
+## 🔧 A hint of a few projects that I'm working on
 
-## What I build with
+- A retro file-transfer helper for getting files onto vintage computers.
+- Recreating Snake in BASIC. The last time I built Snake was in Visual Basic around 2007.
+- Small tools that solve everyday annoyances.
+- Experiments with hardware.
 
-HTML · CSS · JavaScript · a little Python · web forms · Grok Build · Grok Bot · whatever gets the job done
+This list will inevitably grow faster than I can finish it.
 
-## Full honesty
+## 🧰 My toolbox
 
-I'm a learner, not an expert. Smaller steps, and I check every change myself.
+HTML · CSS · Dart · JavaScript · PHP · Python · Ruby · SQL · Web Forms · Whatever else I need to learn along the way.
 
-If something looks broken, it probably is. Open an issue and roast me (nicely, please).
+I use both traditional and modern tools. AI is one of them, but curiosity is usually what gets a project started.
+
+## 🖥️ Things I geek out about
+
+- Retro computing and technology history
+- Old operating systems and forgotten software
+- Modern and emerging technologies
+- Hardware, software, and how they interact
+- The early internet
+- Building, experimenting, and learning
 
 ---
 
-Software comes and goes, but hardware is forever.
+Always curious. Always learning. Always tinkering.
 
-What should I build next?
+**What should we explore next?**
